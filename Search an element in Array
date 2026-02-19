@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+    int N,X,count=0;
+    int *ptr;
+    scanf("%d %d",&N,&X);
+    ptr=(int*) malloc(N*sizeof(int));
+    for(int i=0; i<N ;i++)
+    scanf("%d",&ptr[i]);
+    for(int i=0;i<N;i++)
+    {
+        if(ptr[i]==X)
+        count++;
+    }
+    if(count>0)
+    printf("YES");
+    else
+    printf("NO");
+    return 0;
+}
